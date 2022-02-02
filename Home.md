@@ -1,1 +1,1 @@
-Welcome to the joinmarket-webui-docker wiki!
+You are probably looking for the [Web UI Wiki](https://github.com/joinmarket-webui/joinmarket-webui/wiki).
